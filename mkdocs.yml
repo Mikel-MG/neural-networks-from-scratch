@@ -8,6 +8,7 @@ nav:
       - Non-linear binary classification: notebooks/2_binary_non-linear_classification.ipynb
       - Multiclass classification: notebooks/3_multiclass_classification.ipynb
       - Representation learning: notebooks/4_representation_learning.ipynb
+      - Numerical gradient check: notebooks/5_numerical_gradient_check.ipynb
   - Math:
       - Activation functions: math_activations.md
       - Loss functions: math_losses.md
@@ -44,20 +45,19 @@ plugins:
         python:
           paths: [src]
           options:
-              allow_inspection: true
-              show_signature_annotations: false
-              show_root_heading: false
-              show_root_toc_entry: false
-              show_source: true
-              backlinks: true
-              # show_inheritance_diagram: true
-              show_submodules: true
-              docstring_style: google
-              members_order: source
+            allow_inspection: true
+            show_signature_annotations: false
+            show_root_heading: false
+            show_root_toc_entry: false
+            show_source: true
+            backlinks: true
+            # show_inheritance_diagram: true
+            show_submodules: true
+            docstring_style: google
+            members_order: source
   - mkdocs-jupyter:
       ignore_h1_titles: true
       custom_mathjax_url: "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/latest.js?config=TeX-AMS_CHTML-full,Safe"
-
 
 markdown_extensions:
   - admonition
